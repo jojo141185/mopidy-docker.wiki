@@ -2,7 +2,7 @@ If you are using alsa audio output in mopidy and you see the following error mes
 ```
 AL lib: (EE) ALCplaybackAlsa_open: Could not open playback device 'default': No such file or directory
 ```
-
+## Check Playback
 To check and probably solve this issue, you can try the following steps:
 
 1. Get a bash shell in the container:
@@ -23,6 +23,8 @@ _You will probably receive an error such like:_
 > aplay: main:830: audio open error: No such file or directory
 ```
 This could be due to the setting of an incorrect default alsa device.
+
+## Setup default ALSA-Device
 - To list your available alsa sound devices run:
 ```
 aplay -l
